@@ -1,0 +1,12 @@
+parameter,value,unit,description
+launch_budget,155000,GBP,Total launch budget (hard limit; total spend must not exceed this)
+revenue_per_pound_refit,2.25,GBP per GBP,Estimated year-1 revenue contribution per GBP 1 spent on refit and fit-out
+revenue_per_pound_marketing,2.86,GBP per GBP,Estimated year-1 revenue contribution per GBP 1 spent on marketing
+revenue_per_pound_stock,3.81,GBP per GBP,Estimated year-1 revenue contribution per GBP 1 spent on stock depth
+revenue_per_pound_training,1.67,GBP per GBP,Estimated year-1 revenue contribution per GBP 1 spent on staff training
+food_waste_per_pound_stock,0.206,GBP per GBP,Estimated food-waste cost per GBP 1 of stock spend
+sustainability_points_per_pound_refit,0.00375,points per GBP,Sustainability points earned per GBP 1 of refit spend
+target_revenue_year1,423000,GBP,Board target: minimum first-year revenue
+target_waste_cost_max,4640,GBP,Board target: maximum acceptable food-waste cost
+target_sustainability_points,223,points,Board target: sustainability points from refit spend
+target_training_spend_min,21500,GBP,Board target: minimum spend on staff training

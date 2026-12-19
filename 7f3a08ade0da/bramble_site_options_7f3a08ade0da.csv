@@ -1,0 +1,16 @@
+criterion,description,indicative_weight,Site1_ListerYard,Site2_FoundryLane,Site3_RiversideWharf,Site4_Cornmarket,Site5_PortviewSquare
+annual_lease_cost,Annual lease cost (GBP thousands per year; lower is better),0.16,77,48,58,93,66
+catchment_population,Catchment population within 1 mile (thousands; higher is better),0.201,36,110,94,48,88
+median_income,Median household income in catchment (GBP thousands; higher is better),0.139,41,29,35.5,48,31.5
+competitor_intensity,Competitor intensity: bakeries/cafes within 0.5 mile (count; lower is better),0.096,5,12,7,6,9
+accessibility,"Accessibility score (public transport and parking, 0-100; higher is better)",0.135,67,71,62,51,77
+sustainability,Building sustainability rating (0-100; higher is better),0.269,50,49,59,45,87
+,,,,,,,
+MD pairwise judgments (AHP criteria matrix, row compared to column, Saaty 1-9 scale; reciprocals indicate inverse preference),,,,,
+criterion,annual_lease_cost,catchment_population,median_income,competitor_intensity,accessibility,sustainability,
+annual_lease_cost,1,1,1,2,1,0.5,
+catchment_population,1,1,2,2,2,1,
+median_income,1,0.5,1,2,1,0.5,
+competitor_intensity,0.5,0.5,0.5,1,1,0.3333,
+accessibility,1,0.5,1,1,1,0.5,
+sustainability,2,1,2,3,2,1,

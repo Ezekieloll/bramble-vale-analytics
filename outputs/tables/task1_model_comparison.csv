@@ -1,0 +1,9 @@
+,coef_main,p_main,coef_with_format,p_with_format
+C(store_format)[T.market_town],,,-2127.7,0.014
+C(store_format)[T.retail_park],,,1658.855,0.039
+Intercept,5531.613,0.001,8180.962,0.0
+catchment_k,11.038,0.032,2.875,0.625
+competitors,-209.02,0.001,-224.622,0.0
+floor_area,30.708,0.0,11.361,0.12
+income_k,20.154,0.451,77.782,0.008
+transport,69.338,0.0,42.527,0.004
